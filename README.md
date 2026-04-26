@@ -10,8 +10,8 @@
 ## b) Tratamento de erro 404
 
 - Funcionalidade: Personalização da página de "Página não encontrada".
-- Localização: Arquivo criado em src/main/resources/templates/error/404.html.Teste: 
-- Ao acessar uma rota inexistente, a aplicação exibe a página personalizada automaticamente.
+- Localização: Arquivo criado em src/main/resources/templates/error/404.html.
+- Teste: Ao acessar uma rota inexistente, a aplicação exibe a página personalizada automaticamente.
 
 ## c) Ciclo de vida de um Controller
 ### Descrição: Implementação de métodos anotados com @PostConstruct e @PreDestroy para monitorar a criação e destruição do componente.
